@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+*.bak
+__pycache__/
+*.pyc
+.*
+!.gitignore
+!.github/
+*.md
+!README.md
